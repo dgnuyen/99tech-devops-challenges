@@ -1,0 +1,2 @@
+curl -s https://example.com/api/12346
+curl -s https://example.com/api/12362
